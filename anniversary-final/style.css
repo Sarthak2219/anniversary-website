@@ -1,0 +1,6 @@
+
+body { margin:0; background:#0d0d0d; color:#fff; font-family:Arial; text-align:center; }
+.title { margin-top:40px; font-size:32px; }
+.slideshow { width:90%; margin:30px auto; }
+.slide { width:80%; margin:10px auto; border-radius:12px; display:block; }
+.letter, .poem { width:80%; margin:40px auto; padding:20px; background:#1a1a1a; border-radius:12px; }
