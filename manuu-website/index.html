@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For My Princess❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #ffb3c6, #ffc3a0);
+        font-family: "Segoe UI", sans-serif;
+        overflow-x: hidden;
+    }
+
+    /* INTRO */
+    .intro {
+        text-align: center;
+        margin-top: 40px;
+        animation: fadeIn 2s ease-in-out;
+    }
+    .intro h1 {
+        font-size: 2.8rem;
+        color: #d1225b;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+        margin-bottom: 10px;
+    }
+    .intro p {
+        font-size: 1.2rem;
+        color: #683e46;
+    }
+
+    /* SLIDESHOW */
+    .slideshow-container {
+        width: 90%;
+        max-width: 850px;
+        height: 520px;
+        margin: 60px auto;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+        position: relative;
+    }
+    .slide {
+        display: none;
+        width: 100%;
+        height: 100%;
+    }
+    .slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .caption {
+        position: absolute;
+        bottom: 15px;
+        width: 100%;
+        text-align: center;
+        font-size: 1.6rem;
+        color: #fff;
+        text-shadow: 2px 2px 8px black;
+        font-weight: bold;
+    }
+
+    /* LOVE LETTER */
+    .letter-box {
+        width: 90%;
+        max-width: 850px;
+        margin: 40px auto;
+        background: rgba(255,255,255,0.85);
+        padding: 25px;
+        border-radius: 18px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        animation: fadeIn 2s ease;
+    }
+    .letter-box h2 {
+        text-align: center;
+        font-size: 2rem;
+        color: #d1225b;
+        margin-bottom: 10px;
+    }
+    .letter-box p {
+        font-size: 1.15rem;
+        line-height: 1.6;
+        color: #4b2e30;
+        text-align: center;
+    }
+
+    /* POETRY SECTION */
+    .poetry {
+        width: 90%;
+        max-width: 850px;
+        margin: 40px auto 60px auto;
+        background: rgba(255,255,255,0.85);
+        padding: 25px;
+        border-radius: 18px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        animation: fadeIn 2s ease-in-out;
+        text-align: center;
+        color: #4b2e30;
+        font-size: 1.2rem;
+        line-height: 1.8;
+        white-space: pre-line;
+    }
+
+    /* Floating Emojis */
+    .emoji {
+        position: fixed;
+        font-size: 30px;
+        animation: floatUp 10s linear infinite;
+        opacity: 0.7;
+        pointer-events: none;
+    }
+    @keyframes floatUp {
+        from { transform: translateY(100vh); }
+        to { transform: translateY(-10vh); }
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" autoplay loop>
+    <source src="audio/music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const bg = document.getElementById("bgMusic");
+    bg.volume = 0.0;
+    let volume = 0.0;
+
+    const fadeIn = setInterval(() => {
+        if (volume < 1.0) {
+            volume += 0.01;
+            bg.volume = volume;
+        } else {
+            clearInterval(fadeIn);
+        }
+    }, 150);
+</script>
+
+<!-- FLOATING EMOJIS -->
+<script>
+    const emojis = ["🐣", "❤️‍🩹"];
+    for (let i = 0; i < 30; i++) {
+        let e = document.createElement("div");
+        e.className = "emoji";
+        e.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+        e.style.left = Math.random() * 100 + "vw";
+        e.style.animationDuration = (Math.random() * 6 + 6) + "s";
+        e.style.fontSize = (Math.random() * 20 + 18) + "px";
+        document.body.appendChild(e);
+    }
+</script>
+
+<!-- INTRO -->
+<div class="intro">
+    <h1>For My Princess Manuu ❤️</h1>
+    <p>You are the reason behind my smile, my peace, and my happiness.</p>
+</div>
+
+<!-- SLIDESHOW -->
+<div class="slideshow-container" id="slideshow">
+
+    <div class="slide"><img src="images/1000002435.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002436.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002437.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002438.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002429.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002430.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002431.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002432.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002433.jpg"><div class="caption">My cutie pie ❤️</div></div>
+    <div class="slide"><img src="images/1000002434.jpg"><div class="caption">My cutie pie ❤️</div></div>
+
+</div>
+
+<script>
+    let slideIndex = 0;
+    const showSlides = () => {
+        const slides = document.getElementsByClassName("slide");
+        for (let s of slides) s.style.display = "none";
+        slideIndex++;
+        if (slideIndex > slides.length) slideIndex = 1;
+        slides[slideIndex - 1].style.display = "block";
+        setTimeout(showSlides, 3500);
+    };
+    showSlides();
+</script>
+
+<!-- LOVE LETTER -->
+<div class="letter-box">
+    <h2>My Promise to You ❤️</h2>
+    <p>
+        My Manuu, these moments with you mean more than words can express.  
+        Your smile, your innocence, your softness — it all melts me every single day.  
+        I want you to know that you’re loved beyond conditions, beyond reasons, beyond time.  
+        You’re my peace, my princess, my cutie pie, the one my heart always chooses.  
+        Forever yours — Sarthak ❤️
+    </p>
+</div>
+
+<!-- POETRY AT THE END -->
+<div class="poetry">
+
+Chhe mahine ho gaye…  
+par tere saath bitaya har pal ✨  
+abhi bhi pehli baar jaisa lagta hai ❤️  
+
+Tujh mein woh sukoon hai  
+jo main dhoondta nahi—  
+bas tujhmein mil jaata hoon 🌙  
+
+Har hassi, har roothna, har baat teri  
+mere dil mein halka sa ghar bana gayi hai 🏡💗  
+
+Tere bina zindagi chal toh jaati…  
+par tumhare saath,  
+zindagi jee jaati hai 💕  
+
+Chhe mahine mein  
+tum meri aadat nahi bani—  
+tum mera armaan,  
+meri dua,  
+meri kami,  
+mera pyaar… sab kuch ban gayi ❤️‍🔥  
+
+Aage ka har din,  
+har mahina,  
+har saal…  
+sirf ek hi cheez chahta hoon—  
+tum, tumhare saath, tumhare saath hi 🤍  
+
+Happy 6 months, my love.  
+Tum ho toh sab hai 💞  
+
+</div>
+
+</body>
+</html>
